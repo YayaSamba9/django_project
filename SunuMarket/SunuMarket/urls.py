@@ -25,3 +25,6 @@ urlpatterns = [
     path('admin/', admin.site.urls),  # Toute URL commençant par /admin/ est dirigée vers l'interface d'administration Django
     path('api/', include('product.urls'))
 ]
+
+handler404 = 'utils.error_views.handler404'
+handler500 = 'utils.error_views.handler500'

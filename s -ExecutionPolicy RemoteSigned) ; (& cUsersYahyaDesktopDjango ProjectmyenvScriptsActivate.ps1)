@@ -1,0 +1,17 @@
+[33mcommit b86becab59b3b625713cad47da98455dd7f966ae[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mlocal_working[m[33m)[m
+Author: Yahyacoulibaly97 <yahyacoulibaly97@gmail.com>
+Date:   Tue Aug 4 09:45:41 2026 +0000
+
+    pip install django-filter
+
+[33mcommit df93927678804c9df093a699a92268cb531a3690[m[33m ([m[1;31morigin/main[m[33m, [m[1;32mmain[m[33m)[m
+Author: Yahyacoulibaly97 <yahyacoulibaly97@gmail.com>
+Date:   Tue Aug 4 09:39:39 2026 +0000
+
+    I add a new fonctionnality in filters.py (To filter by keyword, min price, max price etc ... )
+
+[33mcommit aa81e72f4debc08ccb90e28d12d9fd3df79933dc[m
+Author: Yahyacoulibaly97 <yahyacoulibaly97@gmail.com>
+Date:   Mon Aug 3 23:58:15 2026 +0000
+
+    My first django project (ecommerce)

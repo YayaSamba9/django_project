@@ -27,12 +27,13 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = os.environ.get("SECRET_KEY")
 
 # AVERTISSEMENT DE SÉCURITÉ : ne faites pas tourner l'application avec le mode debug activé en production !
-DEBUG = os.environ.get("DEBUG") == 'True'
+# DEBUG = os.environ.get("DEBUG") == 'True'
+DEBUG = False
 
 # Liste des noms de domaine/hôtes autorisés à servir cette application.
 # Vide ici car DEBUG=True ; à remplir obligatoirement avant la mise en production
 # (ex: ['sunumarket.sn', 'www.sunumarket.sn']).
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['localhost']
 
 # Définition de l'application
 
